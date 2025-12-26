@@ -1,0 +1,30 @@
+
+/* Base styles to prevent 404 and provide smooth rendering */
+:root {
+  --gold: #d4af37;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #020202;
+  color: #fff;
+}
+
+/* Custom scrollbar for premium feel */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #222;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--gold);
+}
